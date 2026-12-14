@@ -1,0 +1,39 @@
+{
+  "name": "Sendwerk",
+  "id": "sendwerk",
+  "available": true,
+  "short_desc": "File transfer in Rust: one static binary, streamed downloads, data stays on your disk or your bucket.",
+  "author": "Sebastian K. Hochreiter",
+  "port": 8137,
+  "categories": ["data", "utilities"],
+  "description": "Sendwerk is a self-hosted file transfer service. You upload a file or several, get a link, and the recipient downloads it in the browser, no account needed. Links can carry an expiry date and a download limit.\n\nBuilt for operators: one static Rust binary, no PHP, no database server, no Composer. Downloads are streamed in small pieces, so memory stays flat no matter how many people download at once. Storage is either a directory on disk or any S3 compatible bucket.\n\nAccounts use Argon2id, sessions last 30 days, and there is an admin page with quotas, blocking and an event log. Mail with the download link goes through your own SMTP server. The source is on GitHub: https://github.com/sebastianhochreiter/sendwerk",
+  "tipi_version": 1,
+  "version": "v0.6.0",
+  "source": "https://github.com/sebastianhochreiter/sendwerk",
+  "website": "https://sebastianhochreiter.github.io/sendwerk/",
+  "exposable": true,
+  "dynamic_config": true,
+  "supported_architectures": ["amd64"],
+  "created_at": 1765718400000,
+  "updated_at": 1765718400000,
+  "force_pull": true,
+  "min_tipi_version": "4.0.0",
+  "form_fields": [
+    {
+      "type": "text",
+      "label": "Admin email",
+      "env_variable": "SENDWERK_ADMIN_EMAILS",
+      "placeholder": "you@example.org",
+      "hint": "The account with this address gets access to the admin page.",
+      "required": false
+    },
+    {
+      "type": "text",
+      "label": "Public URL",
+      "env_variable": "SENDWERK_BASE_URL",
+      "placeholder": "https://files.example.org",
+      "hint": "Needed for the links that go out by mail. Without it, links point to the local address.",
+      "required": false
+    }
+  ]
+}
