@@ -10,7 +10,7 @@ The official Runtipi app store no longer takes new apps ([explanation](https://g
 2. Add this URL:
 
    ```
-   https://github.com/sebastianhochreiter/runtipi-appstore
+   https://github.com/sebastianhochreiter/sendwerk-appstore
    ```
 
 3. Save, then install **Sendwerk** from the store.
