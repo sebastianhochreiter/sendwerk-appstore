@@ -19,14 +19,14 @@ Requires Runtipi 4.0 or newer.
 
 ## What the app sets up
 
-- Image `ghcr.io/sebastianhochreiter/sendwerk`, amd64
+- Image `ghcr.io/sebastianhochreiter/sendwerk:v0.9.1`, amd64 and arm64
 - One volume at `${APP_DATA_DIR}/data`, holding the chunks and the database file
 - Sign in required, so the instance is not open to the internet by itself
 - An access code is generated on first start and printed in the app log
 
 ## Updating the app
 
-Change `version` in `apps/sendwerk/config.json`, set the same tag in `apps/sendwerk/docker-compose.json`, bump `tipi_version` and `updated_at`, then push.
+Sendwerk opens and merges a tested update PR after verifying each stable release.
 
 ## Checks
 

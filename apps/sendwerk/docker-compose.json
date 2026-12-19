@@ -4,17 +4,35 @@
   "services": [
     {
       "name": "sendwerk",
-      "image": "ghcr.io/sebastianhochreiter/sendwerk:v0.6.0",
+      "image": "ghcr.io/sebastianhochreiter/sendwerk:v0.9.1",
       "isMain": true,
       "internalPort": 8080,
       "user": "0:0",
       "environment": [
-        { "key": "SENDWERK_ADDR", "value": "0.0.0.0:8080" },
-        { "key": "SENDWERK_AUTH_REQUIRED", "value": "1" },
-        { "key": "SENDWERK_STORAGE", "value": "/data/chunks" },
-        { "key": "SENDWERK_DB", "value": "/data/transfers.db" },
-        { "key": "SENDWERK_ADMIN_EMAILS", "value": "${SENDWERK_ADMIN_EMAILS}" },
-        { "key": "SENDWERK_BASE_URL", "value": "${SENDWERK_BASE_URL}" }
+        {
+          "key": "SENDWERK_ADDR",
+          "value": "0.0.0.0:8080"
+        },
+        {
+          "key": "SENDWERK_AUTH_REQUIRED",
+          "value": "1"
+        },
+        {
+          "key": "SENDWERK_STORAGE",
+          "value": "/data/chunks"
+        },
+        {
+          "key": "SENDWERK_DB",
+          "value": "/data/transfers.db"
+        },
+        {
+          "key": "SENDWERK_ADMIN_EMAILS",
+          "value": "${SENDWERK_ADMIN_EMAILS}"
+        },
+        {
+          "key": "SENDWERK_BASE_URL",
+          "value": "${SENDWERK_BASE_URL}"
+        }
       ],
       "volumes": [
         {
