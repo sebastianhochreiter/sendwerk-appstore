@@ -19,7 +19,7 @@ Requires Runtipi 4.0 or newer.
 
 ## What the app sets up
 
-- Image `ghcr.io/sebastianhochreiter/sendwerk:v0.10.1`, amd64 and arm64
+- Image `ghcr.io/sebastianhochreiter/sendwerk:v0.11.0`, amd64 and arm64
 - One volume at `${APP_DATA_DIR}/data`, holding the chunks and the database file
 - Sign in required, so the instance is not open to the internet by itself
 - An access code is generated on first start and printed in the app log
